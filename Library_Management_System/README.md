@@ -1,4 +1,4 @@
-# Library Management System (Labs 02-07, Module 9 & Module 10)
+# Library Management System 
 
 ## Folder Structure
 ```text
