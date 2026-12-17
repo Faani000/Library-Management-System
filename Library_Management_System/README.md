@@ -15,14 +15,14 @@ Library_Management_System/
 │   └── BookPrerequisiteGraph.h              # Module 10: Directed Acyclic Graph (DAG)
 ├── src/                                     # Subfolder 2: Program files (.cpp) + single main.cpp
 │   ├── ConsoleInput.cpp                     # Safe console input helpers (no main)
-│   ├── Lab02_ReturnedBookStack.cpp          # Module 2 module functions (no main)
-│   ├── Lab03_BookRequestQueue.cpp           # Module 3 module functions (no main)
-│   ├── Lab04_PriorityBookQueue.cpp          # Module 4 module functions (no main)
-│   ├── Lab05_BookCollectionList.cpp         # Module 5 module functions (no main)
-│   ├── Lab06_CircularBookRotation.cpp       # Module 6 module functions (no main)
-│   ├── Lab07_BorrowingSessionList.cpp       # Module 7 module functions (no main)
-│   ├── Lab09_BookHashTable.cpp              # Module 9 module functions (no main)
-│   ├── Lab10_BookPrerequisiteGraph.cpp      # Module 10 module functions (no main)
+│   ├── ReturnedBookStack.cpp          # Module 2 module functions (no main)
+│   ├── BookRequestQueue.cpp           # Module 3 module functions (no main)
+│   ├── PriorityBookQueue.cpp          # Module 4 module functions (no main)
+│   ├── BookCollectionList.cpp         # Module 5 module functions (no main)
+│   ├── CircularBookRotation.cpp       # Module 6 module functions (no main)
+│   ├── BorrowingSessionList.cpp       # Module 7 module functions (no main)
+│   ├── BookHashTable.cpp              # Module 9 module functions (no main)
+│   ├── BookPrerequisiteGraph.cpp      # Module 10 module functions (no main)
 │   └── main.cpp                             # Single integrated entry point calling all modules
 └── README.md                                # Project documentation
 ```
